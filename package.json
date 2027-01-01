@@ -1,0 +1,14 @@
+{
+  "name": "yujin-ephemeral-im",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A password-gated encrypted ephemeral instant messenger for text, images, video, and voice.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
